@@ -1,1 +1,14 @@
+title: Pridepedia
+description: A community wiki about LGBTQ+ identities, terminology, and pride flags.
+url: "https://pridepedia.github.io"
+baseurl: "/wiki"
 
+markdown: kramdown
+
+collections:
+  terms:
+    output: true
+    permalink: /:name/
+
+exclude:
+  - README.md
