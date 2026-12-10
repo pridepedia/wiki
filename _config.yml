@@ -4,6 +4,16 @@ url: "https://pridepedia.github.io"
 baseurl: "/wiki"
 
 markdown: kramdown
+remote_theme: abhinavs/moonwalk
+
+plugins:
+  - jekyll-remote-theme
+  - jekyll-seo-tag
+  - jekyll-feed
+
+theme_config:
+  appearance: auto
+  appearance_toggle: true
 
 collections:
   terms:
