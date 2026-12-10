@@ -2,4 +2,4 @@
 title: Pridepedia
 ---
 
-# Pridepedia
+# Welcome to Pridepedia
