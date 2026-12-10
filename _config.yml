@@ -10,10 +10,12 @@ plugins:
   - jekyll-remote-theme
   - jekyll-seo-tag
   - jekyll-feed
+author: "Pridepedia Contributors"
 
 theme_config:
   appearance: auto
   appearance_toggle: true
+  show_copyright: true
 
 collections:
   terms:
