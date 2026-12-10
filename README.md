@@ -1,2 +1,2 @@
 # Pridepedia
-## https://pridepedia.github.io/wiki
+### https://pridepedia.github.io/wiki
